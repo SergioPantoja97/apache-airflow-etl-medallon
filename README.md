@@ -73,7 +73,7 @@ Para borrar también los datos persistidos de PostgreSQL, usa `docker compose do
 
 ## Informe
 
-Consulta [informe-laboratorio.md](informe-laboratorio.md) para ver el objetivo, el detalle de la ejecución y las validaciones realizadas.
+Consulta el [informe completo de entrega](entregables/informe-laboratorio-airflow.md) para ver los objetivos, la arquitectura, el procedimiento, los resultados y las conclusiones. El [informe técnico resumido](informe-laboratorio.md) también está disponible.
 
 ## Aviso
 
