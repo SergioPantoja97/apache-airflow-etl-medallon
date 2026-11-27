@@ -1,0 +1,14 @@
+.env
+logs/*
+!logs/.gitkeep
+config/*
+!config/.gitkeep
+plugins/*
+!plugins/.gitkeep
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+medallon/data/silver/*
+medallon/data/gold/*
