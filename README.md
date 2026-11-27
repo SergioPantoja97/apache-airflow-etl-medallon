@@ -2,6 +2,11 @@
 
 Laboratorio académico para ejecutar Apache Airflow 3.3.2 en Windows mediante Docker Desktop con backend WSL2. El pipeline procesa datos de estudiantes en capas Bronze, Silver y Gold.
 
+## Integrantes
+
+- Sergio Luis Pantoja Lasso
+- Luis Gerardo Restrepo
+
 ## Arquitectura
 
 Docker Compose levanta Airflow con `CeleryExecutor`, PostgreSQL 16 y Redis 7.2. Los servicios principales son API server, scheduler, DAG processor, triggerer y worker.

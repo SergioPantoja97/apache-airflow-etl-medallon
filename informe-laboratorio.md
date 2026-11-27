@@ -4,6 +4,11 @@
 
 Configurar Apache Airflow en Windows mediante Docker Desktop con backend WSL2 y ejecutar un pipeline ETL de ejemplo con arquitectura Medallion (Bronze, Silver y Gold).
 
+## Integrantes
+
+- Sergio Luis Pantoja Lasso
+- Luis Gerardo Restrepo
+
 ## 2. Entorno utilizado
 
 - Sistema anfitrión: Windows con Docker Desktop y WSL2.
