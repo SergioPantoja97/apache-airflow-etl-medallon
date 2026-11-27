@@ -8,6 +8,7 @@ Configurar Apache Airflow en Windows mediante Docker Desktop con backend WSL2 y 
 
 - Sergio Luis Pantoja Lasso
 - Luis Gerardo Restrepo
+- Dilmer Gutierrez
 
 ## 2. Entorno utilizado
 

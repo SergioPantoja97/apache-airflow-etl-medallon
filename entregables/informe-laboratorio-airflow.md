@@ -8,6 +8,7 @@
 
 - Sergio Luis Pantoja Lasso
 - Luis Gerardo Restrepo
+- Dilmer Gutierrez
 
 **Fecha:** 26 de noviembre de 2026  
 **Repositorio:** [apache-airflow-etl-medallon](https://github.com/SergioPantoja97/apache-airflow-etl-medallon)

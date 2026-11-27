@@ -6,6 +6,7 @@ Laboratorio académico para ejecutar Apache Airflow 3.3.2 en Windows mediante Do
 
 - Sergio Luis Pantoja Lasso
 - Luis Gerardo Restrepo
+- Dilmer Gutierrez
 
 ## Arquitectura
 
